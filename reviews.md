@@ -6,14 +6,14 @@ permalink: /reviews/
 title: "Reviews of T&T"
 subtitle: "We feel your love"
 metaDescription: "Hundreds of kind words from customers of This & That, Manchester’s favourite curry house on Soap St in the Northern Quarter. Read the reviews."
-updated: 2026-12-04
+updated: 2026-12-12
 ---
 
 **Some of the kind words people have left on [our Google Maps listing](https://goo.gl/maps/xTNreANmJEz) over the years:**
 
 ❤️❤️❤️
 
-_Last update: December 4, 2026_
+_Last update: December 12, 2026_
 
 ---
 
@@ -1750,6 +1750,10 @@ Strongly recommend this peculiar place. Long shared tables, vibrant atmosphere o
 
 ---
 
+Always busy but great food that is fresh with good ingredients that is available on a budget. One of the better restaurants despite low price. It's definately a different dining experience than some of the more expensive restaurants but offers up better quality than these places. Quality and value together is unusual.
+
+---
+
 Best rice & three in the Northern Quarter. Simple.
 
 ---
@@ -2144,6 +2148,10 @@ Wow what a nice little find. The food is amazing. The safe was fevy friendly and
 
 ---
 
+really good value! being one of the healthier options for a quick lunch i really appreciate this spot 😊
+
+---
+
 Delicious curry, cheap, good portions. The people are nice and friendly and I love the atmosphere there.
 
 ---
@@ -2454,6 +2462,10 @@ Hidden gem as other people have said, I've now been here a few times and have al
 ---
 
 Very nice food and service
+
+---
+
+I doubt there's a better place to eat in or out in the city centre
 
 ---
 
@@ -3568,6 +3580,10 @@ Great currys and superbly made kebabs.
 
 ---
 
+Yum, easy and great value for quality!
+
+---
+
 This hidden gem is the best known of several similar outlets in Manchester's northern quarter. Don't let the plastic chairs and Formica tables put you off, the food is amazing. Nothing like your usual Indian restaurant, these curries are proper, no-nonsense, delicious and spicy. Feels like authentic food. Always a choice with good veggie selection. Makes my mouth water just thinking about it!
 
 ---
@@ -3968,6 +3984,10 @@ the staff or the food, I've took several people over the years and they are all 
 ---
 
 It's the best. Don't tell anyone please  :)
+
+---
+
+Always good. Great value for money
 
 ---
 
@@ -4660,6 +4680,10 @@ You will probably think you turned down the wrong way and then you notice the do
 ---
 
 Fantastic & affordable rice and 3. Curry's spiced beautifully, lamb and chicken succulent, breads soft fluffy and fresh from the Tandoor. Very affordable for a city centre location. Different menu day by day.
+
+---
+
+Had a great meal from here. The menu is more limited than most Indian restaurants but I liked that as I often struggle to choose. Reasonable portion size and price, absolutely delicious, all round just a good place.
 
 ---
 
