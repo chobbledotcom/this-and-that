@@ -6,14 +6,14 @@ permalink: /reviews/
 title: "Reviews of T&T"
 subtitle: "We feel your love"
 metaDescription: "Hundreds of kind words from customers of This & That, Manchester’s favourite curry house on Soap St in the Northern Quarter. Read the reviews."
-updated: 2026-12-12
+updated: 2026-12-18
 ---
 
 **Some of the kind words people have left on [our Google Maps listing](https://goo.gl/maps/xTNreANmJEz) over the years:**
 
 ❤️❤️❤️
 
-_Last update: December 12, 2026_
+_Last update: December 18, 2026_
 
 ---
 
@@ -2056,6 +2056,10 @@ Can't be beaten for really good, value curry. I had rice with chicken tikka masa
 ---
 
 Forget about the atmosphere. This place not only serves excellent food but is also superb value for money! A must visit every time I'm in Manchester during the day if time allows.
+
+---
+
+Great place for a tasty curry in a hurry! 🙏🏻
 
 ---
 
@@ -4993,6 +4997,10 @@ Top place for cheap eats good flavour
 ---
 
 Food here has always been great. Visited lots of times over the years and is always our go to lunch spot whenever in Manchester
+
+---
+
+Great food at unbelievable prices.
 
 ---
 
