@@ -6,14 +6,14 @@ permalink: /reviews/
 title: "Reviews of T&T"
 subtitle: "We feel your love"
 metaDescription: "Hundreds of kind words from customers of This & That, Manchester’s favourite curry house on Soap St in the Northern Quarter. Read the reviews."
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 
 **Some of the kind words people have left on [our Google Maps listing](https://goo.gl/maps/xTNreANmJEz) over the years:**
 
 ❤️❤️❤️
 
-_Last update: December 25, 2026_
+_Last update: January 1, 2027_
 
 ---
 
@@ -4465,6 +4465,10 @@ Lovely people, we left full and happy.
 
 We had a great experience. Kids very welcome. They even got rice and Naan Bread because the lovely Curries where a bit hot for them.
 I just have to write something to the bad review by Philippe Nieto. He ment that he gave the owner £30 (1 20£ note and 1 10£note) but the owner said that he gad given him only 2 10£. The owner said then they could find out a bit later by cheching the CCTV. Philippe startet shouting that he will give a bad review and throw his food on the floor and left the place making everybody realy uncomforble.
+
+---
+
+Great food and zero bullshit. A real gem. I love it!
 
 ---
 
